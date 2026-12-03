@@ -67,6 +67,13 @@ h2, p, .big-button, .social, .navbar .nav-links a, footer {
   background-color: rgba(0, 0, 0, 0.5);
 }
 
+/* the logo is the page's h1, so strip the heading styles */
+.navbar .site-title {
+  margin: 0;
+  font-size: inherit;
+  line-height: 0;
+}
+
 .navbar .logo {
   height: 80px;
   width: auto;
