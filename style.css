@@ -6,6 +6,12 @@
 }
 
 /* Reset & Base Styles */
+/* images keep their shape now that they carry width/height */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
